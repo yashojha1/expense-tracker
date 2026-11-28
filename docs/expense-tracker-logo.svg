@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220" role="img" aria-labelledby="title desc">
+  <title id="title">Expense Tracker logo</title>
+  <desc id="desc">A wallet containing a report document and rupee symbol</desc>
+  <rect width="220" height="220" rx="48" fill="#0D7377"/>
+  <rect x="48" y="52" width="124" height="116" rx="18" fill="#F7FAF8"/>
+  <path d="M48 82h124v18H48z" fill="#15304A" opacity="0.12"/>
+  <rect x="70" y="72" width="80" height="14" rx="7" fill="#DDEBE8"/>
+  <circle cx="110" cy="126" r="42" fill="#FFFFFF" stroke="#0D7377" stroke-width="8"/>
+  <path d="M118 104c-5-5-12-7-20-4-7 3-10 11-6 17 4 6 14 5 23 8 9 3 12 12 8 19-4 8-15 11-25 7-6-2-10-5-14-9M110 91v70" fill="none" stroke="#15304A" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="172" cy="48" r="22" fill="#F59E0B"/>
+  <path d="M162 40h20M162 48h20M168 48c0 9 12 9 12 0 0-8-12-8-12-16" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+</svg>

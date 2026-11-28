@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Build and package outputs
+build/
+dist/
+wheels/
+site/
+
+# Node / Vite
+web/node_modules/
+web/dist/
+
+# Local secrets and OAuth credentials
+.env
+.env.*
+!.env.example
+client_secret.json
+token.json
+token.json.invalid-scope
+
+# Generated personal and financial data
+data/*.csv
+data/reports/
+data/logs/
+data/progress.json
+web/public/transactions.csv
+
+# macOS and Windows
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+
+expense-tracker.code-workspace
+credentials.json
+
+# Local personal configuration
+config/categories.json

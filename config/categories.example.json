@@ -1,0 +1,53 @@
+{
+  "excluded": "Excluded: transfers & investments",
+  "categories": [
+    "Groceries",
+    "Food & dining",
+    "Travel & transport",
+    "Health & medical",
+    "Shopping",
+    "Bills & utilities",
+    "Subscriptions & digital",
+    "Rent & property (review)",
+    "Transfers to people (review)",
+    "Other / unclear"
+  ],
+  "rules": [
+    {
+      "category": "Excluded: transfers & investments",
+      "keywords": ["INVESTMENT", "MUTUAL FUND", "STOCK BROKER"]
+    },
+    {
+      "category": "Groceries",
+      "keywords": ["SUPERMARKET", "GROCERY", "FRESH MARKET"]
+    },
+    {
+      "category": "Food & dining",
+      "keywords": ["RESTAURANT", "CAFE", "FOOD DELIVERY"]
+    },
+    {
+      "category": "Travel & transport",
+      "keywords": ["RAIL", "METRO", "TAXI", "AIRLINE", "HOTEL"]
+    },
+    {
+      "category": "Health & medical",
+      "keywords": ["HOSPITAL", "CLINIC", "PHARMACY", "INSURANCE"]
+    },
+    {
+      "category": "Bills & utilities",
+      "keywords": ["ELECTRIC", "WATER", "INTERNET", "MOBILE", "RECHARGE"]
+    },
+    {
+      "category": "Subscriptions & digital",
+      "keywords": ["STREAMING", "SOFTWARE", "CLOUD", "SUBSCRIPTION"]
+    },
+    {
+      "category": "Rent & property (review)",
+      "keywords": ["RENT", "PROPERTY", "HOUSING SOCIETY"]
+    },
+    {
+      "category": "Shopping",
+      "keywords": ["ONLINE STORE", "RETAIL", "FASHION", "MARKETPLACE"]
+    }
+  ]
+}
