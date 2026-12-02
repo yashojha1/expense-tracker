@@ -41,7 +41,6 @@ A reusable Python and web dashboard that pulls transaction alert emails from Gma
 expense-tracker/
 ├── config/
 │   ├── categories.example.json  # Reusable category-rule template
-│   └── categories.json          # Your local rules (ignored by Git)
 ├── data/                     # Local generated CSV, progress, PDFs, logs
 ├── scripts/                  # macOS and Windows scheduling installers
 ├── src/expense_tracker/
